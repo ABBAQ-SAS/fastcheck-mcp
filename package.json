@@ -1,0 +1,8 @@
+{
+  "name": "fastcheck-mcp",
+  "version": "1.0.0",
+  "description": "FastCheck: public read-only MCP server that checks figures quoted in French public debate against official primary sources (Le coût des promesses).",
+  "homepage": "https://coutdespromesses.fr/fastcheck/agents",
+  "license": "MIT",
+  "private": true
+}
