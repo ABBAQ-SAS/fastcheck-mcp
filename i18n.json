@@ -1,0 +1,16 @@
+[
+  {
+    "locale": "en-US",
+    "name": "FastCheck — Le coût des promesses",
+    "summary": "Check figures quoted in French public debate (debates, speeches, notes) against official primary sources. Read-only, no key. “No data” does not mean “false”.",
+    "description": "Public, read-only MCP server that compares figures quoted in French public debate with official values from cards verified on primary sources (Insee, Eurostat, Banque de France, ECB). Check one sentence or a whole document; each result gives the official value, period, scope, gap and source link. A card's verdict applies to the claim the card judges, not to your sentence; “no data” does not mean “false”. 300 calls per hour per IP, including 30 document checks.",
+    "tags": "fact-checking,statistics,france,public-finance,economy,journalism"
+  },
+  {
+    "locale": "fr-FR",
+    "name": "FastCheck — Le coût des promesses",
+    "summary": "Vérifie les chiffres cités dans le débat public français (débats, discours, notes) face aux sources officielles. Lecture seule, sans clé. « Pas de donnée » ne veut pas dire « faux ».",
+    "description": "Serveur MCP public, en lecture seule, qui compare les chiffres cités dans le débat public français aux valeurs officielles de cartes vérifiées sur sources primaires (Insee, Eurostat, Banque de France, BCE). Vérifie une phrase ou un document entier ; chaque résultat donne la valeur officielle, la période, le périmètre, l'écart et le lien vers la source. Le verdict d'une carte porte sur l'affirmation qu'elle juge, pas sur ta phrase ; « pas de donnée » ne veut pas dire « faux ». 300 appels par heure et par IP, dont 30 vérifications de document.",
+    "tags": "vérification,statistiques,france,finances publiques,économie,journalisme"
+  }
+]
