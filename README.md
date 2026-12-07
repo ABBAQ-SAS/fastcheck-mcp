@@ -1,5 +1,7 @@
 # FastCheck MCP — Le coût des promesses
 
+[![mcptry](https://mcptry.com/badge/fr.coutdespromesses/fastcheck)](https://mcptry.com/servers/fr.coutdespromesses/fastcheck)
+
 Public, read-only MCP server that checks figures quoted in French public debate (speeches, debates, notes, transcripts) against official values from cards verified on primary sources (Insee, Eurostat, Banque de France, ECB…).
 
 **Endpoint:** `https://coutdespromesses.fr/mcp` (Streamable HTTP, no key, no account)
